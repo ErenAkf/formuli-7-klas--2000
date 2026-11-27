@@ -1,1 +1,1 @@
-# formuli-7-klas--2000
+# formuli-7-klas-Bulvest/2000
