@@ -1,1 +1,1 @@
-# formuli-7-klas-Bulvest/2000
+# formuli-fizka-7-klas-Bulvest/2000
